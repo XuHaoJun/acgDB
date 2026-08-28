@@ -1,3 +1,5 @@
+
+
 # acgDB
 acgDB 是一個集合大量 ACG(Anime Comics Games) 動畫、漫畫、遊戲作品基本資料的資料庫，
 資料來源是 [巴哈姆特](http://www.gamer.com.tw/) 網頁爬蟲。
@@ -133,6 +135,7 @@ http://acgdb.herokuapp.com/api/acgs/search?q=Cat&lang=EN
 參數 | 選填類型 | 說明 |
 ------- | ---------------- | ----------:
 numPage | 必要 | 數字
+numDays | 可選 | 數字，預設值是 14
 
 ### 範例
 
